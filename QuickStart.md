@@ -15,7 +15,7 @@ A connection dialog will appear, asking you for:
 * **login** : Your login as communicated by the administrator. If the installation is fresh, use admin.
 * **password** : Your password. If the installation is fresh, use admin as password
 
-# Creating a pentest
+# Pentest Manager
 
 Once logged in, the pentest manager opens automatically
 
@@ -25,4 +25,15 @@ Here you can:
 * Create a new pentest / Duplicate an existing one
 * Connect to a pentest
 * Export/import a Pollenisator pentest
+
+## Create a pentest
+
+To create a pentest you have to be in the pentest manager. 
+If not open, Ctrl+O or File->Pentest Manager
+
+Then click on **Create new Pentest**.
+
+The following window opens:
+
+![create_pentest](https://github.com/fbarre96/PollenisatorGUI/assets/16072608/957f3ff8-71d1-44b6-9363-ecbc0d737bd1)
 
