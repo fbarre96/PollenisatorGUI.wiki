@@ -37,3 +37,20 @@ The following window opens:
 
 ![create_pentest](https://github.com/fbarre96/PollenisatorGUI/assets/16072608/957f3ff8-71d1-44b6-9363-ecbc0d737bd1)
 
+Here you can fill many information, here is what they are:
+* **Pentest name** : The pentest cosmetic name, it will appear on the Pentest manager list.
+* **Mission name** : It is only used as a data for the report generation, choose something generic
+* **Client's name**: It is only used as a data for the report generation
+* **Report language**: This is fully depending on the report templates that exists on the server. Only defects written in this language will be searched whenever a defect is searched.
+* **Pentest type**: The option available are editable in the global settings of pollenisator. It allows to restrict the defects and cheatsheets loaded.
+* **Starting and Ending**: the starting and ending date of the pentest engagement. This will limit scans only to this date time interval.
+
+* **Scope**: The initial scope of the pentest engagement. It should be IPs, hostnames or range of IPs in the X.X.X.X/YY format
+
+* **Pentester search**: Search for other collaborators on this pentest, only those selected here plus yourself and admins will have access to this pentest. You can add pentesters laters in the settings.
+
+* **Settings** (CAUTION): Those settings will expand the scope of the engagement automatically if selected.
+  * **Add domains whose IP are in scope** :   If selected, pollenisator will perform a DNS lookup on each domain name that will be added to the pentest (with nmap, Reverse DNS lookup, sub-domaine bruteforce etc.). If the DNS reply match a IP range scope, it will be added to the scope.
+  * **Add domains who have a parent domain in scope**:  If selected, all domains found will be checked against existing scope to see if there is a parent domain in scope. Exemple: if your scope is mydomain.com and you find the subdomain sub.mydomain.com with a subdomain bruteforcer, sub.mydomain.com will be added to the scope.
+  *  **(WARNING) Add all domains found** : If selected, all domains found though the engagement will be considered in scope.
+ 
