@@ -1,5 +1,5 @@
 
-### SCRIPT
+### Quick Install using the script
 
 ```
 git clone https://github.com/fbarre96/PollenisatorGUI
@@ -7,7 +7,7 @@ cd PollenisatorGUI
 ./install.sh
 ```
 
-### MANUAL 
+### Manual installation 
 
 #### Package required 
 
@@ -32,7 +32,7 @@ It is sometime not the case though and you should in this case install it manual
 ** Specific case of Exegol containers ** : On exegol, the tkinter module is not compiled within the pyvenvs used. To recompile the pyvenv of your choice with the tkinter option, use this command : `env PYTHON_CONFIGURE_OPTS="--enable-shared --with-tcltk-includes=/usr/include/tcl --with-tcltk-libs=\"/usr/lib/tcl8.6 /usr/lib/tk8.6\"" pyenv install --verbose "<PYTHON_VERSION desired>"`
 
 
-#### Installation :
+#### Package Installation
 
 ```
 git clone https://github.com/fbarre96/PollenisatorGUI
