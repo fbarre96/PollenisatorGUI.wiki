@@ -31,7 +31,7 @@ By default, tkinter is shipped with python and integrated.
 It is sometime not the case though and you should in this case install it manually 
 ** Specific case of Exegol containers ** : On exegol, the tkinter module is not compiled within the pyvenvs used. To recompile the pyvenv of your choice with the tkinter option, use this command : 
 
-`env PYTHON_CONFIGURE_OPTS="--enable-shared --with-tcltk-includes=/usr/include/tcl --with-tcltk-libs=\"/usr/lib/tcl8.6 /usr/lib/tk8.6\"" pyenv install --verbose "<PYTHON_VERSION desired>"`
+`PYTHON_CONFIGURE_OPTS="--enable-shared --with-tcltk-includes=/usr/include/tcl --with-tcltk-libs=\"/usr/lib/tcl8.6 /usr/lib/tk8.6\"" pyenv install --verbose "<PYTHON_VERSION desired>"`
 
 
 #### Package Installation
@@ -67,3 +67,10 @@ If you are on a native UNIX-like systme, try:
 #### pollenisator-gui command not found
 
 `pipx ensurepath` then log out and relog in
+
+#### ModuleNotFoundError: _tkinter
+
+Your python does not come with tcl/tk, reinstall it with tcl/tk.
+If you use pyenv, you can do it with the command below : 
+
+`PYTHON_CONFIGURE_OPTS="--enable-shared --with-tcltk-includes=/usr/include/tcl --with-tcltk-libs=\"/usr/lib/tcl8.6 /usr/lib/tk8.6\"" pyenv install --verbose "<PYTHON_VERSION desired>"`
