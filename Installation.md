@@ -37,9 +37,7 @@ It is sometime not the case though and you should in this case install it manual
 #### Package Installation
 
 ```
-git clone https://github.com/fbarre96/PollenisatorGUI
-cd PollenisatorGUI
-pipx install .
+pipx install pollenisator-gui
 ```
 
 Check if you have a warning message saying that pip default install forder is out of your PATH.
