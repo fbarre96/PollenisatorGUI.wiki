@@ -103,7 +103,6 @@ For our LAN pentest, let's say that I want to perform the host and port recon au
 
 ![recon_tools](https://github.com/fbarre96/PollenisatorGUI/assets/16072608/6e18f81e-9d19-4817-b3a4-5cfde443225e)
 
-So i :
 1. type "recon" inside the Category filter, press enter
 2. click on ALL to select all of them.
 3. click on the switch to "Continuously queue selected command(s)" because I will add discovered scopes to my pentest.
