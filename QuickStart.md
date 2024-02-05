@@ -66,7 +66,7 @@ For the scope section, I supplied the Network range in which my computer was. We
 
 Now the dashboard is open. Here we have two choices:
 1. start an autoscan to perform the recon command for us, and  click on "Start auto scan"
-2. do everything yourself and click on "Go to pentest".
+2. do everything yourself and click on "Go to pentest". (#[pentest](https://github.com/fbarre96/PollenisatorGUI/wiki/QuickStart#Pentest))
 
 ### (Optional) Autoscan
 
@@ -116,7 +116,7 @@ let's check in the scan module:
 You see here 3 commands are running, DNSrecon, nmap.tcp and Nmap.all.tcp.
 For more options here, consult the "Scan" module.
 
-### Start pentest
+### Pentest
 
 Let's say that I don't want to start an autoscan, I clicked on "Go to pentest" so I land in the "Main View" module.
 
