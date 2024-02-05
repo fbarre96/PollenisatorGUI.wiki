@@ -77,6 +77,10 @@ If you chose the autoscan option, the following dialog may open:
 ![worker_choose](https://github.com/fbarre96/PollenisatorGUI/assets/16072608/02cca142-a44f-4360-b306-64be48086af0)
 
 This dialog only occurs when there is no worker yet on the pentest, which will likely be the case here. It allows you to start a worker with 3 options:
-1. **Use this computer** : the system where you install the GUI will be used (exegol here)
-inside a pre-configured docker on the server or on your computer.
-The autoscan wi
+1. **Use this computer** : the system where you install the GUI will be used (exegol here). **WARNING** If you choose this option, any pentester that is allowed on your pentest will be able to execute anything he wants on a worker, so it is highly recommended to use this option in a virtual machine or container only (or trust your teammates).
+2. **inside a preconfigured docker on the server**: If you choose this option and the server allows it (docker is installed and pollenisator does not run inside a docker), the server will try to start the Pollenisator-Worker docker (https://hub.docker.com/r/algosecure/pollenisator-worker) and register it as a worker.
+3. **Inside a preconfigured docker locally)** : If you have docker installed and you are not running pollenisatorGUI in a docker container, you can use this button to pull and start the Pollenisator-Worker docker locally (https://hub.docker.com/r/algosecure/pollenisator-worker). 
+
+If you are following this quickstart guide and you are running an exegol container as a host, you can choose the first option **use this computer**.
+
+
