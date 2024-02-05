@@ -4,6 +4,6 @@
 * Usage by example
   * [Internal/LAN Pentest](https://github.com/fbarre96/PollenisatorGUI/wiki/Pentest-LAN-example)
 * Features
-  * [https://github.com/fbarre96/PollenisatorGUI/wiki/Autoscan](Autoscan) 
-* [Modules](https://github.com/fbarre96/PollenisatorGUI/wiki/Modules)
+  * [Autoscan](https://github.com/fbarre96/PollenisatorGUI/wiki/Autoscan)
+* Modules Description
   * [Dashboard](https://github.com/fbarre96/PollenisatorGUI/wiki/Modules#Dashboard)
