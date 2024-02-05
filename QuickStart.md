@@ -1,10 +1,16 @@
-# Connection to a pollenisator server
+For the Quick Start exemple, let's say you are a pentester in an LAN / internal network pentest situation.
+Let's assume that you have installed PollenisatorGUI inside an exegol container (https://github.com/ThePorgs/Exegol)
+Let's say the client is **ecorp** and the report shall be written in english.
 
-Once installed, you should be able to run it using the command
+The prerequisites are:
+1. **Having a up and running pollenisator server listening** (see https://github.com/fbarre96/Pollenisator)
+2. **Installation of the PollenisatorGUI is already done**
 
-`pollenisator-gui`
+Run the `pollenisator-gui` command to start the pollenisator graphical Client.
+(If that's not the case, follow the instructions steps once again or refer to the troubleshoot section in the Installation section.)
 
-If that's not the case, follow the instructions steps once again or refer to the troubleshoot section in the Installation section.
+# Connection to your pollenisator server
+
 
 ![Connection_dialog](https://github.com/fbarre96/PollenisatorGUI/assets/16072608/178c6ba6-40d9-45c6-b18e-4215e5ad7b9b)
 
@@ -35,7 +41,7 @@ Then click on **Create new Pentest**.
 
 The following window opens:
 
-![create_pentest](https://github.com/fbarre96/PollenisatorGUI/assets/16072608/957f3ff8-71d1-44b6-9363-ecbc0d737bd1)
+![create_pentest_filled](https://github.com/fbarre96/PollenisatorGUI/assets/16072608/01cc2517-fe7d-4960-bed3-3cd1a759e97c)
 
 Here you can fill many information, here is what they are:
 * **Pentest name** : The pentest cosmetic name, it will appear on the Pentest manager list.
@@ -54,16 +60,23 @@ Here you can fill many information, here is what they are:
   * **Add domains who have a parent domain in scope**:  If selected, all domains found will be checked against existing scope to see if there is a parent domain in scope. Exemple: if your scope is mydomain.com and you find the subdomain sub.mydomain.com with a subdomain bruteforcer, sub.mydomain.com will be added to the scope.
   *  **(WARNING) Add all domains found** : If selected, all domains found though the engagement will be considered in scope.
  
-## Dashboard
+## 1st step : Start recon phase
 
-Once the pentest is setup, you land on the dashboard page.
+For the scope section, I supplied the Network range in which my computer was. We can add more later as we discover other networks.
 
-![Capture_Dashboard](https://github.com/fbarre96/PollenisatorGUI/assets/16072608/01e9a43b-a869-4035-831d-97955b02466b)
+Now the dashboard is open. Here we have two choices:
+1. start an autoscan to perform the recon command for us, and  click on "Start auto scan"
+2. do everything yourself and click on "Go to pentest".
 
-This module goal is to show you the pentest global results (number of hosts and vulnerability detected) or eventually start your investigation.
+### (Optionnal) Autoscan
 
-In the image above each zone is delimited in red, here are the numbers described:
-1. Pentest results: the number of hostnames and IPs discvered is shown here and underneath is the number of total security defects discovered.
-2. Go to Pentest: This button brings you directly to to the "Main View" module in order to start the pentest manually.
-3. Start autoscan: this will start a serie of dialog so you can choose which security tools you want to automatically launch, and which computer will serve as the worker. This part enable you to start your recon phase quickly and continuously if you want.
-4. Results : below is the table for your pentests findings. You will find here every tagged object and every security defect in the pentest. The other buttons and input are here to help you filter and search for what you want to see.
+Autoscan is a feature that will automatically launch tools queued for execution. The number of parallel tool execution, allowed commands and whether or not new tools will be automatically queued is customizable. The tools queued are executed on **"workers"**. any computer/docker can be registered as a pollenisator worker.
+
+If you chose the autoscan option, the following dialog may open:
+
+![worker_choose](https://github.com/fbarre96/PollenisatorGUI/assets/16072608/02cca142-a44f-4360-b306-64be48086af0)
+
+This dialog only occurs when there is no worker yet on the pentest, which will likely be the case here. It allows you to start a worker with 3 options:
+1. **Use this computer** : the system where you install the GUI will be used (exegol here)
+inside a pre-configured docker on the server or on your computer.
+The autoscan wi
