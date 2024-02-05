@@ -68,7 +68,11 @@ Now the dashboard is open. Here we have two choices:
 1. start an autoscan to perform the recon command for us, and  click on "Start auto scan"
 2. do everything yourself and click on "Go to pentest". (#[pentest](https://github.com/fbarre96/PollenisatorGUI/wiki/QuickStart#Pentest))
 
-### (Optional) Autoscan
+### Pentest
+
+Let's say that I don't want to start an autoscan, I clicked on "Go to pentest" so I land in the "Main View" module.
+
+### Autoscan (Optional)
 
 Autoscan is a feature that will automatically launch tools queued for execution. The number of parallel tool execution, allowed commands and whether or not new tools will be automatically queued is customizable. The tools queued are executed on **"workers"**. any computer/docker can be registered as a pollenisator worker.
 
@@ -115,13 +119,6 @@ let's check in the scan module:
 
 You see here 3 commands are running, DNSrecon, nmap.tcp and Nmap.all.tcp.
 For more options here, consult the "Scan" module.
-
-### Pentest
-
-Let's say that I don't want to start an autoscan, I clicked on "Go to pentest" so I land in the "Main View" module.
-
-
-
 
 
 
