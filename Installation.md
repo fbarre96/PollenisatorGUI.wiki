@@ -29,9 +29,14 @@ Docker can be installed to fire-up a scan worker. Otherwise, your computer can b
 
 By default, tkinter is shipped with python and integrated.
 It is sometime not the case though and you should in this case install it manually 
-** Specific case of Exegol containers ** : On exegol, the tkinter module is not compiled within the pyvenvs used. To recompile the pyvenv of your choice with the tkinter option, use this command : 
+
+**Specific case of Exegol containers** : On exegol, the tkinter module is not compiled within the pyvenvs used. To recompile the pyvenv of your choice with the tkinter option, use this command : 
 
 `PYTHON_CONFIGURE_OPTS="--enable-shared --with-tcltk-includes=/usr/include/tcl --with-tcltk-libs=\"/usr/lib/tcl8.6 /usr/lib/tk8.6\"" pyenv install --verbose "<PYTHON_VERSION desired>"`
+
+#### REQUIRED : X11
+
+By default, an X11 server is running on most linux distribs. If you are running on MacOs, you may have to install **xquartz**.
 
 
 #### Package Installation
@@ -72,3 +77,10 @@ Your python does not come with tcl/tk, reinstall it with tcl/tk.
 If you use pyenv, you can do it with the command below : 
 
 `PYTHON_CONFIGURE_OPTS="--enable-shared --with-tcltk-includes=/usr/include/tcl --with-tcltk-libs=\"/usr/lib/tcl8.6 /usr/lib/tk8.6\"" pyenv install --verbose "<PYTHON_VERSION desired>"`
+
+#### _tkinter.TclError: couldn't connect to display ":0.0"
+
+This happen if the X11 display server is not available, either because you are running a docker with no X11 sharing, or because you do not have a X11 server at all.
+
+This often happen in MacOS -> Exegol/docker installation because MacOS does not come with a X11 server by default.
+Install XQuartz if that is your case and check how to share the X11 server with your docker if the problem persists. 
